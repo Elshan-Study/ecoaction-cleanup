@@ -1,0 +1,26 @@
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# React Native
+EcoActionApp/android/app/build/
+EcoActionApp/android/build/
+EcoActionApp/android/.gradle/
+EcoActionApp/android/local.properties
+EcoActionApp/ios/build/
+EcoActionApp/ios/Pods/
+EcoActionApp/*.keystore
+!EcoActionApp/android/app/debug.keystore
+
+# Vite / React admin
+ecoaction-admin/dist/
+
+# Backend
+ecoaction-cleanup-api/db.json
+ecoaction-cleanup-api/.env
+
+# Editor / OS
+.vscode/
+.DS_Store
+*.log
